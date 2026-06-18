@@ -1,0 +1,8 @@
+# Node tooling
+node_modules/
+
+# Video render artifacts
+frames/
+*.webm
+*.mp4
+render-tmp/
