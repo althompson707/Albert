@@ -14,8 +14,11 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "@babel/standalone": "^7.26.4",
     "@sparticuz/chromium": "^131.0.1",
     "playwright": "^1.60.0",
-    "puppeteer-core": "^23.11.1"
+    "puppeteer-core": "^23.11.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
   }
 }
